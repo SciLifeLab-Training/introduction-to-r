@@ -52,7 +52,7 @@ course:
   #
   # Shown at the top of the landing page.
 
-  title: "Introduction to R"
+  title: "Introduction to data visualisation with R"
   subtitle: "Learn to explore, analyse and visualise your research data with R"
   description: |
     This training introduces R, a **free and widely used programming language

@@ -14,3 +14,6 @@
 # LinkedIn blocks automated checks (status code 999), even for pages
 # that exist.
 ^https?://([a-z]+\.)?linkedin\.com
+
+# Our Canvas course needs a login.
+https://canvas.su.se/courses/12345

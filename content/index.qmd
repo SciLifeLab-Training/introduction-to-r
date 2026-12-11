@@ -4,7 +4,7 @@ title: "Training Content Pages"
 
 Use the training content pages to provide learning materials and activities for your training participants.
 
-You can organise the pages to suit the structure of your training (for example: by day, module, topic, or seperate sections) or structure them around what participants need to learn and do.
+You can organise the pages to suit the structure of your training (for example: by day, module, topic, or separate sections) or structure them around what participants need to learn and do.
 
 In this template, the pages demonstrate how to use Markdown and Quarto to organise and format content. Use them as examples when creating your own training pages: find an example that suits your needs, copy the code snippet, and replace the demonstration text with your own. This way, you can build your pages without having to write Markdown from scratch.
 
@@ -22,4 +22,4 @@ If you want to learn more about Markdown, check out these free resources:
 - [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet) – A quick reference to common Markdown syntax.
 - [Markdown Tutorial](https://www.markdowntutorial.com/) – An interactive introduction to Markdown.
 - [StackEdit](https://stackedit.io/app#) – An in-browser Markdown editor.
-- [Markdown Exercises](https://github.com/SciLifeLab-Training/markdown-exercises-does-not-exist) – Practice exercises for Markdown.
+

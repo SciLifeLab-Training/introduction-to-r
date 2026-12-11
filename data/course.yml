@@ -52,7 +52,7 @@ course:
   #
   # Shown at the top of the landing page.
 
-  title: "Training title"
+  title: "Introduction to R"
   subtitle: "Training subtitle"
 
   # --------------------------------------------------

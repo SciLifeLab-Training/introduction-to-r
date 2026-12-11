@@ -88,8 +88,8 @@ course:
     and leave with code you can reuse for your own projects.
 
   credits:
-    value: numerical value
-    unit: "hp/ECTS"
+    value: 2
+    unit: "ECTS"
     note: "E.g: specify whether formal approval of credits is determined by the participant's host university."
 
   # --------------------------------------------------

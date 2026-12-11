@@ -1,7 +1,7 @@
 {
-  "title": "Training title",
+  "title": "Introduction to R",
   "upload_type": "lesson",
-  "description": "<p>Provide a short description of the training, including its main topic, purpose, or focus.</p>\n<p>Training dates: 2026-01-01 – 2026-01-02.</p>\n<p>Training website: <a href=\"https://scilifelab-training.github.io/introduction-to-r/0000/\">https://scilifelab-training.github.io/introduction-to-r/0000/</a></p>\n<p>Funded by: Name of funding organisation.</p>",
+  "description": "<p>This training introduces R, a free and widely used programming langauge for data analysis and statistics. It is designed for researchers who work with data, but have little or no programming experience.</p>\n<p>Through short demonstrations and hands-on excercises, you learn how to read data into R, clean and reshape it, summarise it, and create publication-quality plots. You work with real research data throughout, and leave with code you can reuse for your own projects.</p>\n<p>Training dates: 2026-01-01 – 2026-01-02.</p>\n<p>Training website: <a href=\"https://scilifelab-training.github.io/introduction-to-r/0000/\">https://scilifelab-training.github.io/introduction-to-r/0000/</a></p>\n<p>Funded by: Name of funding organisation.</p>",
   "creators": [
     {
       "name": "Lastname1, Firstname1",

@@ -75,11 +75,17 @@ course:
   #
   # Basic information about the training.
 
-  title: "Training title"
-  subtitle: "Short subtitle describing the training."
-  description: >
-    Provide a short description of the training, including its main
-    topic, purpose, or focus.
+  title: "Introduction to R"
+  subtitle: "Learn to explore, analyse and visualise your research data with R"
+  description: |
+    This training introduces R, a free and widely used programming langauge
+    for data analysis and statistics. It is designed for researchers who
+    work with data, but have little or no programming experience.
+
+    Through short demonstrations and hands-on excercises, you learn how to
+    read data into R, clean and reshape it, summarise it, and create
+    publication-quality plots. You work with real research data throughout,
+    and leave with code you can reuse for your own projects.
 
   credits:
     value: numerical value

@@ -3,7 +3,7 @@
 cff-version: 1.2.0
 message: If you use or reuse these training materials, please cite them as below.
 title: Introduction to R
-abstract: This training introduces R, a free and widely used programming langauge for data analysis and statistics. It is designed for researchers who work with data, but have little or no programming experience. Through short demonstrations and hands-on excercises, you learn how to read data into R, clean and reshape it, summarise it, and create publication-quality plots. You work with real research data throughout, and leave with code you can reuse for your own projects.
+abstract: This training introduces R, a free and widely used programming language for data analysis and statistics. It is designed for researchers who work with data, but have little or no programming experience. Through short demonstrations and hands-on exercises, you learn how to read data into R, clean and reshape it, summarise it, and create publication-quality plots. You work with real research data throughout, and leave with code you can reuse for your own projects.
 authors:
 - family-names: Lastname1
   given-names: Firstname1
